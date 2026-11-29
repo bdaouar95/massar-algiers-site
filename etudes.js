@@ -10,8 +10,10 @@
   // Photos libres de droits (Wikimedia Commons). Les crédits s'affichent en bas de page, obligatoires pour CC BY-SA.
   var HERO = 'assets/etudes/hero-etudiants-cluj.jpg';
   // Vidéos (Mixkit, licence gratuite) : boucle de fond du haut de page et présentation de 30 s
-  var HERO_VIDEO = 'assets/etudes/video/hero-campus.mp4', HERO_POSTER = 'assets/etudes/video/hero-campus.jpg';
-  var PRES_VIDEO = 'assets/etudes/video/massar-study-presentation.mp4', PRES_POSTER = 'assets/etudes/video/massar-study-presentation.jpg';
+  // Fond du haut de page : miroirs Alger / Europe (Higgsfield), version verticale sur téléphone
+  var HERO_MOB = window.matchMedia && window.matchMedia('(max-width: 700px)').matches;
+  var HERO_VIDEO = 'assets/etudes/video/hero-site-' + (HERO_MOB ? 'mobile' : 'ordi') + '.mp4', HERO_POSTER = 'assets/etudes/video/hero-site-' + (HERO_MOB ? 'mobile' : 'ordi') + '.jpg';
+  var PRES_VIDEO = 'assets/etudes/video/film-mama-jy-suis.mp4', PRES_POSTER = 'assets/etudes/video/film-mama-jy-suis.jpg';
   function videoPermise() {
     var c = navigator.connection;
     return !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) && !(c && c.saveData);
@@ -45,14 +47,14 @@
   var C = {
     fr: {
       langBtn: 'عربي', back: 'Agence de voyage',
-      nav: [['Pays', '#pays'], ['Notre offre', '#offre'], ['Étapes', '#etapes'], ['FAQ', '#faq'], ['Consultation', '#diagnostic']],
+      nav: [['Pays', '#pays'], ['Notre offre', '#offre'], ['FAQ', '#faq'], ['Consultation', '#diagnostic']],
       h1a: 'Étudier en', h1b: 'en licence ou en master.', rotPays: ['Roumanie', 'Espagne', 'Italie', 'Tchéquie', 'Bulgarie', 'Hongrie', 'Chine'],
       sub: 'Roumanie, Espagne, Italie, Tchéquie, Chine et plus. Toutes les spécialités, avec une année prépa de langue si besoin. On choisit avec toi le pays et l’université, et on t’accompagne jusqu’au dépôt du visa.',
       btn: 'Commencer mon projet', preuve: '+5 000', preuveTxt: 'étudiants accompagnés, sous notre ancien nom Dartina Center.',
-      vidPill: 'En 30 secondes', vidH1: '<bdi>Massar Study</bdi>,', vidH2: 'en une vidéo.', vidTxt: 'Qui on est, nos 7 destinations, le plan B, nos 5 étapes et nos engagements. Sans le son, tout est écrit.',
-      vidPts: ['+5 000 étudiants accompagnés', 'Licence et master, toutes les spécialités', 'Consultation gratuite, sans engagement'], vidLabel: 'Vidéo de présentation de Massar Study',
+      vidPill: 'Leur histoire', vidH1: 'Mama,', vidH2: "j'y suis.", vidTxt: "Le soir du bac, le dossier, l'admission, le départ, puis la première photo envoyée à sa mère. Une histoire imaginée à partir de ce que vivent nos familles, du premier doute jusqu'à l'arrivée.",
+      vidPts: ['+5 000 étudiants accompagnés', 'Licence et master, toutes les spécialités', 'Consultation gratuite, sans engagement'], vidLabel: "Film « Mama, j'y suis » de Massar Study", sonOn: 'Activer le son', sonOff: 'Couper le son',
       engag: [['Des pays parmi les plus ouverts aux étudiants algériens', 'travel_explore'], ['Universités publiques et accréditées', 'school'], ['Contrat écrit avant tout paiement', 'description'], ['Scolarité payée directement à l’université', 'account_balance']],
-      paysPill: 'Nos destinations', paysH1: 'Sept destinations,', paysH2: 'un seul accompagnement.',
+      paysPill: 'Nos destinations', paysH1: 'Huit destinations,', paysH2: 'un seul accompagnement.',
       pays: [
         { drap: '🇷🇴', rang: 'Europe de l’Est', nom: 'Roumanie', acc: 'Le consulat européen le plus ouvert aux étudiants algériens.', pts: ['Cursus en roumain, en français ou en anglais', 'Année prépa de langue si besoin', 'Diplôme européen'] },
         { drap: '🇪🇸', rang: 'Europe du Sud', nom: 'Espagne', acc: 'Deux consulats en Algérie, et un membre de notre équipe vit en Espagne.', pts: ['Consulats à Alger et à Oran', 'Année de langue espagnole si besoin', 'Diplôme européen'] },
@@ -66,23 +68,23 @@
       pbPill: 'Plan B', pbH1: 'Visa Schengen <span class="nw">refusé&nbsp;?</span>', pbH2: 'Ton projet continue.',
       pbTxt: 'Si l’Europe Schengen ne marche pas pour toi, on a une solution de repli : des pays hors Schengen, avec un visa déposé à Alger et une année prépa sans diplôme d’anglais. Tu ne perds pas ton année.',
       planB: [
-        { drap: '🇷🇸', rang: 'Europe hors Schengen', nom: 'Serbie', acc: 'Le visa étudiant se dépose à l’ambassade de Serbie à Alger.', pts: ['Année prépa de serbe, sans diplôme d’anglais', 'Des frais parmi les plus bas d’Europe', 'Travail autorisé 20 h par semaine'] }
+        { drap: '🇷🇸', rang: 'Europe du Sud-Est', nom: 'Serbie', acc: 'Le visa étudiant se dépose à l’ambassade de Serbie à Alger.', pts: ['Année prépa de serbe, sans diplôme d’anglais', 'Des frais parmi les plus bas d’Europe', 'Travail autorisé 20 h par semaine'] }
       ],
       paysPlus: 'Licence et master, toutes les spécialités : le pays se choisit selon ton profil, ta langue et ton budget.',
       source: 'Les frais de scolarité dépendent de l’université et du programme. Ils sont confirmés par écrit avec chaque université avant toute inscription, et payés directement sur son compte.',
-      offrePill: 'Notre accompagnement', offreH1: 'De ton inscription', offreH2: 'à ton arrivée sur place.',
+      offrePill: 'Notre accompagnement', offreH1: 'De A à Z,', offreH2: 'on s’occupe de tout.', prixDe: 'Accompagnement à partir de', prixVal: '400 €', prixNote: 'Devis détaillé après la consultation gratuite, contrat signé à l’agence avant tout paiement. Aucun paiement en ligne.',
       packTag: 'Admission et visa', packNom: 'Pack Admission',
       packPts: ['Choix du pays, de l’université et du programme selon ton profil', 'Montage et dépôt du dossier d’admission', 'Suivi jusqu’à la lettre d’acceptation', 'Préparation du dossier de visa et accompagnement jusqu’au dépôt'],
       packGar: 'Devis personnalisé après la consultation gratuite, détaillé et signé à l’agence avant tout paiement.',
       optTag: 'En option', optNom: 'Prise en charge totale à l’arrivée',
       optPts: ['Accueil à l’aéroport à ton arrivée', 'Carte SIM et premiers jours sur place', 'Aide à l’installation et aux démarches', 'Accompagnement de A à Z pendant ton installation'],
-      hors: 'Non compris :', horsList: ['frais de scolarité', 'frais du consulat', 'billet d’avion', 'logement', 'assurance'],
+      hors: 'Non compris :', horsList: ['frais de scolarité', 'frais du consulat', 'billet d’avion', 'loyer', 'assurance'],
       etapesTitre: 'Comment ça marche', why: ['Pays bien choisis', 'Contrat écrit', 'Universités vérifiées', 'Suivi jusqu’au départ'],
       etapesLead: '5 étapes', etapesSub: 'Tout se fait avec notre équipe, par WhatsApp ou au bureau. Aucun paiement en ligne.',
       etapes: [['Consultation gratuite', 'Tu remplis le formulaire. Un conseiller te rappelle avec les pays et le budget qui te correspondent.'], ['Choix de l’université', 'On compare ensemble les options et on signe un contrat écrit.'], ['Admission', 'On monte et on dépose ton dossier, jusqu’à la lettre d’acceptation.'], ['Visa', 'Tu paies la scolarité à l’université, puis on prépare ton dossier de visa.'], ['Départ', 'Tu pars seul, ou avec la prise en charge totale à l’arrivée.']],
       faqH1: 'Vos questions,', faqH2: 'nos réponses franches.',
       faq: [
-        ['Pourquoi ces pays ?', 'Parce qu’ils font partie des pays européens les plus ouverts aux étudiants algériens. La Roumanie, par exemple, a le taux de refus le plus bas des consulats européens en Algérie : 18 % des visas Schengen refusés en 2024, contre 34 % en moyenne (Commission européenne). Nous y travaillons avec des universités publiques, et nous montons chaque dossier avec soin pour mettre toutes les chances de ton côté.'],
+        ['Pourquoi ces pays ?', 'Parce qu’ils font partie des pays européens les plus ouverts aux étudiants algériens. La Roumanie, par exemple, est l’un des consulats européens les plus ouverts aux étudiants algériens. Nous y travaillons avec des universités publiques, et nous montons chaque dossier avec soin pour mettre toutes les chances de ton côté.'],
         ['Combien coûte une année au total ?', 'Il faut additionner les frais de scolarité (payés à l’université), le logement, la vie sur place, l’assurance, le visa et le billet. On te donne une estimation complète et écrite pour le pays choisi, avec notre devis, après la consultation gratuite.'],
         ['Je ne parle pas la langue du pays, c’est possible ?', 'Oui. Beaucoup de programmes sont en anglais, certains en français. Sinon, l’année prépa permet d’apprendre la langue pendant un an avant la licence ou le master.'],
         ['Mon diplôme sera-t-il reconnu en Algérie ?', 'Nous ne proposons que des universités publiques ou accréditées. Avant ton inscription, nous vérifions avec toi la procédure d’équivalence auprès du ministère de l’Enseignement supérieur (MESRS), et du ministère de la Santé pour la médecine.'],
@@ -100,31 +102,29 @@
       msgForm: 'Bonjour Massar Study, voici ma demande de consultation :', msgGen: 'Bonjour Massar Study, je souhaite des informations sur les études à l’étranger.',
       defile: ['Roumanie', 'Licence', 'Espagne', 'Master', 'Italie', 'Toutes les spécialités', 'Tchéquie', 'Année prépa', 'Bulgarie', 'Hongrie', 'Chine', 'Dossier de visa'],
       statsTitre: 'Des chiffres, pas des promesses.',
-      stats: [[5000, '+', '', 'étudiants accompagnés'], [7, '', '', 'destinations en Europe et en Chine'], [18, '', ' %', 'de refus de visa en Roumanie en 2024, le plus bas des consulats européens en Algérie'], [2, '', '', 'cycles d’études : licence et master, toutes les spécialités']],
-      servTitre: 'Un seul interlocuteur, de A à Z', servOpt: 'Option',
+      stats: [[5000, '+', '', 'étudiants accompagnés'], [8, '', '', 'destinations en Europe et en Chine'], [100, '', ' %', 'd’universités publiques ou accréditées, vérifiées avant ton inscription'], [2, '', '', 'cycles d’études : licence et master, toutes les spécialités']],
+      servTitre: 'Un seul interlocuteur, de A à Z', servOpt: '',
       services: [
-        ['Choix du pays', 'public', 'On compare avec toi les pays selon ton profil, ta filière et ton budget.'],
-        ['Université et programme', 'school', 'Uniquement des universités publiques ou accréditées, vérifiées avant inscription.'],
-        ['Dossier d’admission', 'folder_open', 'On monte ton dossier complet et on le dépose pour toi.'],
-        ['Lettre d’acceptation', 'mark_email_read', 'On suit ta candidature jusqu’à la réponse de l’université.'],
-        ['Dossier de visa', 'badge', 'Préparation complète de ton dossier et accompagnement jusqu’au dépôt.'],
-        ['Accueil à l’aéroport', 'flight_land', 'Quelqu’un t’attend à ton arrivée, tu n’es jamais seul.', 1],
-        ['Carte SIM', 'sim_card', 'Connecté dès le premier jour pour rassurer ta famille.', 1],
-        ['Installation sur place', 'home', 'Aide aux démarches et à l’installation des premiers jours.', 1]
+        ['Consultation gratuite', 'chat', 'On étudie ton profil, tes notes et ton budget, sans engagement.'],
+        ['Acceptation', 'mark_email_read', 'Le bon pays, la bonne université, ton dossier monté et déposé jusqu’à la lettre d’acceptation.'],
+        ['Inscription à l’université', 'school', 'On t’accompagne pour l’inscription, dans des universités publiques ou accréditées.'],
+        ['Visa', 'badge', 'Préparation complète de ton dossier de visa et accompagnement jusqu’au dépôt.'],
+        ['Réception à l’aéroport', 'flight_land', 'Quelqu’un t’attend à ton arrivée, tu n’es jamais seul.'],
+        ['Hébergement', 'home', 'On t’aide à trouver ton logement et à t’installer les premiers jours.']
       ],
       galPill: 'Nos étudiants', galH1: 'Plus de 5 000 sont partis avec nous,', galH2: 'à ton tour.', galNote: 'Photos de nos étudiants à leur arrivée, à l’époque de Dartina Center.',
       waFr: 'WhatsApp France', slogan: 'Votre réussite, notre mission', exNom: 'ex-Dartina Center'
     },
     ar: {
       langBtn: 'FR', back: 'وكالة السفر',
-      nav: [['الدول', '#pays'], ['عرضنا', '#offre'], ['الخطوات', '#etapes'], ['الأسئلة', '#faq'], ['الاستشارة', '#diagnostic']],
+      nav: [['الدول', '#pays'], ['عرضنا', '#offre'], ['الأسئلة', '#faq'], ['الاستشارة', '#diagnostic']],
       h1a: 'ادرس في', h1b: 'ليسانس أو ماستر.', rotPays: ['رومانيا', 'إسبانيا', 'إيطاليا', 'التشيك', 'بلغاريا', 'المجر', 'الصين'],
       sub: 'رومانيا، إسبانيا، إيطاليا، التشيك، الصين وغيرها. كل التخصصات، مع سنة تحضيرية للغة عند الحاجة. نختار معك البلد والجامعة ونرافقك حتى إيداع ملف التأشيرة.',
       btn: 'ابدأ مشروعك', preuve: '+5000', preuveTxt: 'طالب رافقناهم، باسمنا السابق Dartina Center.',
-      vidPill: 'في 30 ثانية', vidH1: '<bdi>Massar Study</bdi>', vidH2: 'في فيديو واحد.', vidTxt: 'من نحن، وجهاتنا السبع، الخطة البديلة، مراحلنا الخمس والتزاماتنا. بدون صوت، كل شيء مكتوب.',
-      vidPts: ['+5000 طالب رافقناهم', 'ليسانس وماستر، كل التخصصات', 'استشارة مجانية بدون التزام'], vidLabel: 'فيديو تعريفي بـ Massar Study',
+      vidPill: 'قصتهم', vidH1: 'ماما،', vidH2: 'راني وصلت.', vidTxt: 'ليلة الباك، الملف، القبول، السفر، وأول صورة يبعثها لأمه. قصة مستوحاة مما تعيشه عائلاتنا، من أول شك حتى الوصول.',
+      vidPts: ['+5000 طالب رافقناهم', 'ليسانس وماستر، كل التخصصات', 'استشارة مجانية بدون التزام'], vidLabel: 'فيلم « ماما، راني وصلت » من Massar Study', sonOn: 'تشغيل الصوت', sonOff: 'إيقاف الصوت',
       engag: [['دول من الأكثر انفتاحاً على الطلبة الجزائريين', 'travel_explore'], ['جامعات حكومية ومعتمدة', 'school'], ['عقد مكتوب قبل أي دفع', 'description'], ['رسوم الدراسة تُدفع مباشرة للجامعة', 'account_balance']],
-      paysPill: 'وجهاتنا', paysH1: 'سبع وجهات،', paysH2: 'ومرافقة واحدة.',
+      paysPill: 'وجهاتنا', paysH1: 'ثماني وجهات،', paysH2: 'ومرافقة واحدة.',
       pays: [
         { drap: '🇷🇴', rang: 'أوروبا الشرقية', nom: 'رومانيا', acc: 'القنصلية الأوروبية الأكثر انفتاحاً على الطلبة الجزائريين.', pts: ['الدراسة بالرومانية أو الفرنسية أو الإنجليزية', 'سنة تحضيرية للغة عند الحاجة', 'شهادة أوروبية'] },
         { drap: '🇪🇸', rang: 'جنوب أوروبا', nom: 'إسبانيا', acc: 'قنصليتان في الجزائر، وأحد أعضاء فريقنا يقيم في إسبانيا.', pts: ['قنصليتان في الجزائر العاصمة ووهران', 'سنة لتعلم الإسبانية عند الحاجة', 'شهادة أوروبية'] },
@@ -138,23 +138,23 @@
       pbPill: 'الخطة البديلة', pbH1: 'رُفضت تأشيرة شنغن؟', pbH2: 'مشروعك يستمر.',
       pbTxt: 'إذا لم تنجح أوروبا شنغن معك، لدينا حل بديل: دول خارج شنغن، بتأشيرة تُودع في الجزائر وسنة تحضيرية دون شهادة إنجليزية. لن تضيع سنتك.',
       planB: [
-        { drap: '🇷🇸', rang: 'أوروبا خارج شنغن', nom: 'صربيا', acc: 'تأشيرة الدراسة تُودع في سفارة صربيا بالجزائر.', pts: ['سنة تحضيرية للصربية دون شهادة إنجليزية', 'من أقل الرسوم في أوروبا', 'العمل مسموح 20 ساعة أسبوعياً'] }
+        { drap: '🇷🇸', rang: 'جنوب شرق أوروبا', nom: 'صربيا', acc: 'تأشيرة الدراسة تُودع في سفارة صربيا بالجزائر.', pts: ['سنة تحضيرية للصربية دون شهادة إنجليزية', 'من أقل الرسوم في أوروبا', 'العمل مسموح 20 ساعة أسبوعياً'] }
       ],
       paysPlus: 'ليسانس وماستر، كل التخصصات: يُختار البلد حسب ملفك ولغتك وميزانيتك.',
       source: 'رسوم الدراسة تختلف حسب الجامعة والبرنامج. نؤكدها كتابياً مع كل جامعة قبل التسجيل، وتُدفع مباشرة في حسابها.',
-      offrePill: 'مرافقتنا', offreH1: 'من تسجيلك', offreH2: 'إلى وصولك.',
+      offrePill: 'مرافقتنا', offreH1: 'من الألف إلى الياء،', offreH2: 'نتكفل بكل شيء.', prixDe: 'المرافقة ابتداءً من', prixVal: '400 €', prixNote: 'عرض سعر مفصّل بعد الاستشارة المجانية، وعقد يوقّع في الوكالة قبل أي دفع. لا دفع عبر الإنترنت.',
       packTag: 'القبول والتأشيرة', packNom: 'باقة القبول',
       packPts: ['اختيار البلد والجامعة والتخصص حسب ملفك', 'تحضير وإيداع ملف القبول', 'المتابعة حتى رسالة القبول', 'تحضير ملف التأشيرة والمرافقة حتى الإيداع'],
       packGar: 'عرض سعر خاص بك بعد الاستشارة المجانية، مفصّل وموقّع في الوكالة قبل أي دفع.',
       optTag: 'اختياري', optNom: 'التكفل الكامل عند الوصول',
       optPts: ['الاستقبال في المطار عند وصولك', 'شريحة الهاتف والأيام الأولى', 'المساعدة في الاستقرار والإجراءات', 'مرافقة من الألف إلى الياء أثناء استقرارك'],
-      hors: 'غير مشمول:', horsList: ['رسوم الدراسة', 'رسوم القنصلية', 'تذكرة الطيران', 'السكن', 'التأمين'],
+      hors: 'غير مشمول:', horsList: ['رسوم الدراسة', 'رسوم القنصلية', 'تذكرة الطيران', 'الإيجار', 'التأمين'],
       etapesTitre: 'كيف نعمل', why: ['دول مختارة بعناية', 'عقد مكتوب', 'جامعات موثوقة', 'متابعة حتى السفر'],
       etapesLead: '5 خطوات', etapesSub: 'كل شيء يتم مع فريقنا عبر واتساب أو في المكتب. لا دفع عبر الإنترنت.',
       etapes: [['استشارة مجانية', 'تملأ الاستمارة ويتصل بك مستشار بالدول والميزانية المناسبة لك.'], ['اختيار الجامعة', 'نقارن الخيارات معاً ونوقع عقداً مكتوباً.'], ['القبول', 'نحضّر ملفك ونودعه حتى رسالة القبول.'], ['التأشيرة', 'تدفع رسوم الدراسة للجامعة، ثم نحضّر ملف التأشيرة.'], ['السفر', 'تسافر وحدك، أو مع التكفل الكامل عند الوصول.']],
       faqH1: 'أسئلتكم،', faqH2: 'وأجوبتنا الصريحة.',
       faq: [
-        ['لماذا هذه الدول؟', 'لأنها من الدول الأوروبية الأكثر انفتاحاً على الطلبة الجزائريين. رومانيا مثلاً لديها أدنى نسبة رفض بين القنصليات الأوروبية في الجزائر: 18% من تأشيرات شنغن رُفضت سنة 2024، مقابل 34% في المتوسط (المفوضية الأوروبية). نعمل فيها مع جامعات حكومية، ونحضّر كل ملف بعناية لنضع كل الحظوظ في صالحك.'],
+        ['لماذا هذه الدول؟', 'لأنها من الدول الأوروبية الأكثر انفتاحاً على الطلبة الجزائريين. رومانيا مثلاً من أكثر القنصليات الأوروبية انفتاحاً على الطلبة الجزائريين. نعمل فيها مع جامعات حكومية، ونحضّر كل ملف بعناية لنضع كل الحظوظ في صالحك.'],
         ['كم تكلف سنة كاملة؟', 'يجب جمع رسوم الدراسة (تُدفع للجامعة) والسكن والمعيشة والتأمين والتأشيرة والتذكرة. نعطيك تقديراً كاملاً ومكتوباً للبلد المختار، مع عرض سعرنا، بعد الاستشارة المجانية.'],
         ['لا أتكلم لغة البلد، هل هذا ممكن؟', 'نعم. برامج كثيرة بالإنجليزية وبعضها بالفرنسية. وإلا فالسنة التحضيرية تسمح بتعلم اللغة لمدة سنة قبل الليسانس أو الماستر.'],
         ['هل ستُعادل شهادتي في الجزائر؟', 'نقترح فقط جامعات حكومية أو معتمدة. قبل تسجيلك نتحقق معك من إجراءات المعادلة لدى وزارة التعليم العالي، ولدى وزارة الصحة بالنسبة للطب.'],
@@ -172,17 +172,15 @@
       msgForm: 'السلام عليكم Massar Study، هذا طلب الاستشارة:', msgGen: 'السلام عليكم Massar Study، أرغب في معلومات حول الدراسة في الخارج.',
       defile: ['رومانيا', 'ليسانس', 'إسبانيا', 'ماستر', 'إيطاليا', 'كل التخصصات', 'التشيك', 'سنة تحضيرية', 'بلغاريا', 'المجر', 'الصين', 'ملف التأشيرة'],
       statsTitre: 'أرقام، لا وعود.',
-      stats: [[5000, '+', '', 'طالب رافقناهم'], [7, '', '', 'وجهات في أوروبا والصين'], [18, '', '%', 'نسبة رفض التأشيرة لرومانيا سنة 2024، الأدنى بين القنصليات الأوروبية في الجزائر'], [2, '', '', 'مستويات: ليسانس وماستر، كل التخصصات']],
-      servTitre: 'محاور واحد، من الألف إلى الياء', servOpt: 'اختياري',
+      stats: [[5000, '+', '', 'طالب رافقناهم'], [8, '', '', 'وجهات في أوروبا والصين'], [100, '', '%', 'جامعات حكومية أو معتمدة، نتحقق منها قبل تسجيلك'], [2, '', '', 'مستويات: ليسانس وماستر، كل التخصصات']],
+      servTitre: 'محاور واحد، من الألف إلى الياء', servOpt: '',
       services: [
-        ['اختيار البلد', 'public', 'نقارن معك الدول حسب ملفك وتخصصك وميزانيتك.'],
-        ['الجامعة والتخصص', 'school', 'جامعات حكومية أو معتمدة فقط، نتحقق منها قبل التسجيل.'],
-        ['ملف القبول', 'folder_open', 'نحضّر ملفك كاملاً ونودعه نيابة عنك.'],
-        ['رسالة القبول', 'mark_email_read', 'نتابع طلبك حتى رد الجامعة.'],
-        ['ملف التأشيرة', 'badge', 'تحضير كامل لملفك ومرافقة حتى الإيداع.'],
-        ['الاستقبال في المطار', 'flight_land', 'شخص ينتظرك عند وصولك، لن تكون وحدك أبداً.', 1],
-        ['شريحة الهاتف', 'sim_card', 'متصل من اليوم الأول لطمأنة عائلتك.', 1],
-        ['الاستقرار', 'home', 'مساعدة في إجراءات واستقرار الأيام الأولى.', 1]
+        ['استشارة مجانية', 'chat', 'ندرس ملفك ونقاطك وميزانيتك، بدون أي التزام.'],
+        ['القبول', 'mark_email_read', 'البلد المناسب والجامعة المناسبة، ونحضّر ملفك ونودعه حتى رسالة القبول.'],
+        ['التسجيل في الجامعة', 'school', 'نرافقك في التسجيل، في جامعات حكومية أو معتمدة.'],
+        ['التأشيرة', 'badge', 'تحضير كامل لملف التأشيرة ومرافقة حتى الإيداع.'],
+        ['الاستقبال في المطار', 'flight_land', 'شخص ينتظرك عند وصولك، لن تكون وحدك أبداً.'],
+        ['السكن', 'home', 'نساعدك في إيجاد سكنك والاستقرار في الأيام الأولى.']
       ],
       galPill: 'طلبتنا', galH1: 'أكثر من 5000 طالب سافروا معنا،', galH2: 'والآن دورك.', galNote: 'صور طلبتنا عند وصولهم، في فترة Dartina Center.',
       waFr: 'واتساب فرنسا', slogan: 'نجاحكم، مهمتنا', exNom: 'سابقاً Dartina Center'
@@ -217,6 +215,12 @@
     return 'fr';
   }
   var lang = initialLang();
+
+  // La Serbie est présentée comme une destination à part entière, avant la Chine (décision du 29/11/2026)
+  function listePays(t) {
+    var l = t ? t.pays : PHOTOS_PAYS, s = t ? t.planB : PHOTOS_PLANB;
+    return l.slice(0, -1).concat(s, l.slice(-1));
+  }
 
   function carteHtml(p, photo, t, rtl) {
     return '<article class="pays">' +
@@ -267,13 +271,12 @@
         map(t.defile.concat(t.defile), function (m) { return '<span>' + esc(m) + '</span><i>✦</i>'; }) +
       '</div></div>' +
 
-      // Vidéo de présentation (30 s, sans son)
+      // Film « Mama, j'y suis » (32 s, sans son)
       '<section id="video" class="card card-dark e-video-sec">' +
         '<div class="e-video-txt">' + pill(t.vidPill, 'blanche') + h2(t.vidH1, esc(t.vidH2)) + '<p>' + esc(t.vidTxt) + '</p>' +
-          '<ul>' + map(t.vidPts, function (x) { return '<li>' + ic('check_circle') + '<span>' + esc(x) + '</span></li>'; }) + '</ul>' +
           '<a class="btn btn-blanc" href="#diagnostic">' + esc(t.btn) + '</a>' +
         '</div>' +
-        '<div class="e-video-tel"><video class="e-video" src="' + PRES_VIDEO + '" poster="' + PRES_POSTER + '" muted loop playsinline preload="none"' +
+        '<div class="e-video-tel"><video class="e-video" src="' + PRES_VIDEO + '" poster="' + PRES_POSTER + '" muted loop playsinline preload="metadata"' +
           (videoPermise() ? '' : ' controls') + ' aria-label="' + esc(t.vidLabel) + '"></video></div>' +
       '</section>' +
 
@@ -288,14 +291,8 @@
       // Pays
       '<section id="pays" class="card e-pays">' +
         pill(t.paysPill) + h2(t.paysH1, t.paysH2, 'center') +
-        '<div class="e-pays-grid">' + map(t.pays, function (p, i) { return carteHtml(p, PHOTOS_PAYS[i], t, rtl); }) + '</div>' +
+        '<div class="e-pays-grid">' + map(listePays(t), function (p, i) { return carteHtml(p, listePays(null)[i], t, rtl); }) + '</div>' +
         '<p class="e-source"><b>' + esc(t.paysPlus) + '</b><br>' + esc(t.source) + '</p>' +
-      '</section>' +
-
-      // Plan B hors Schengen
-      '<section id="plan-b" class="card e-planb">' +
-        '<div class="e-planb-txt">' + pill(t.pbPill) + h2(t.pbH1, t.pbH2) + '<p>' + esc(t.pbTxt) + '</p></div>' +
-        '<div class="e-planb-cartes">' + map(t.planB, function (p, i) { return carteHtml(p, PHOTOS_PLANB[i], t, rtl); }) + '</div>' +
       '</section>' +
 
       // Offre
@@ -305,31 +302,12 @@
         '<div class="serv-grid">' + map(t.services, function (sv, i) {
           return '<article class="serv' + (sv[3] ? ' opt' : '') + '">' +
             '<div class="serv-haut"><span class="serv-ic">' + ic(sv[1]) + '</span><span class="serv-n" dir="ltr">0' + (i + 1) + '</span></div>' +
-            '<h3>' + esc(sv[0]) + (sv[3] ? ' <em>' + esc(t.servOpt) + '</em>' : '') + '</h3><p>' + esc(sv[2]) + '</p>' +
+            '<div class="serv-txt"><h3>' + esc(sv[0]) + '</h3><p>' + esc(sv[2]) + '</p></div>' +
           '</article>';
         }) + '</div>' +
-        '<div class="e-offre-grid">' +
-          '<article class="pack"><span class="pack-tag">' + esc(t.packTag) + '</span><h3>' + esc(t.packNom) + '</h3>' +
-                        '<ul>' + map(t.packPts, function (x) { return '<li>' + ic('check') + '<span>' + esc(x) + '</span></li>'; }) + '</ul>' +
-            '<div class="pack-garantie">' + ic('description') + '<span>' + esc(t.packGar) + '</span></div>' +
-          '</article>' +
-          '<article class="pack option"><span class="pack-tag">' + esc(t.optTag) + '</span><h3>' + esc(t.optNom) + '</h3>' +
-                        '<ul>' + map(t.optPts, function (x) { return '<li>' + ic('check') + '<span>' + esc(x) + '</span></li>'; }) + '</ul>' +
-            '<a class="btn-split btn-blanc" href="' + wa(t.msgGen + ' (' + t.optNom + ')') + '" target="_blank" rel="noopener">' + esc(t.btn) + '<span class="rond">' + waIco() + '</span></a>' +
-          '</article>' +
-        '</div>' +
+        '<div class="e-prix"><span>' + esc(t.prixDe) + '</span><strong dir="ltr">' + esc(t.prixVal) + '</strong><p>' + esc(t.prixNote) + '</p>' +
+          '<a class="btn btn-blanc" href="#diagnostic">' + esc(t.btn) + '</a></div>' +
         '<div class="e-hors"><b>' + esc(t.hors) + '</b>' + map(t.horsList, function (h) { return '<span>' + esc(h) + '</span>'; }) + '</div>' +
-      '</section>' +
-
-      // Étapes (reprend le bloc « Comment réserver » du site)
-      '<section id="etapes" class="card reserver">' +
-        '<h2>' + esc(t.etapesTitre) + '</h2>' +
-        '<div class="mots">' + map(t.why, function (w) { return '<span>' + esc(w) + '<i aria-hidden="true">+</i></span>'; }) + '</div>' +
-        '<div class="e-ligne" aria-hidden="true"><span></span></div>' +
-        '<div class="etapes">' +
-          '<div class="intro"><b>' + esc(t.etapesLead) + '</b><span>' + esc(t.etapesSub) + '</span></div>' +
-          map(t.etapes, function (s, i) { return '<div><div class="n">0' + (i + 1) + '.</div><div class="t">' + esc(s[0]) + '</div><div class="d">' + esc(s[1]) + '</div></div>'; }) +
-        '</div>' +
       '</section>' +
 
       // Nos étudiants (preuve sociale, masquée si aucune photo)
@@ -419,14 +397,28 @@
   // Bouton « Commencer mon projet » flottant : visible après le haut de page, caché quand le formulaire est à l'écran
   // La présentation démarre quand elle est à l'écran et s'arrête quand on la quitte ; un appui met en pause
   function videoVisible() {
-    var v = document.querySelector('.e-video');
-    if (!v || !videoPermise() || !('IntersectionObserver' in window)) return;
-    var pauseManuelle = false;
-    v.addEventListener('click', function () { if (v.paused) { pauseManuelle = false; v.play(); } else { pauseManuelle = true; v.pause(); } });
+    var v = document.querySelector('.e-video'), b = document.querySelector('.e-son');
+    if (!v) return;
+    var pauseManuelle = false, dejaVue = false;
+    function lecture() { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
+    // Bouton du son : les navigateurs interdisent le son au démarrage automatique, il s'active d'un appui
+    if (b) b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      v.muted = !v.muted;
+      b.setAttribute('aria-pressed', String(!v.muted));
+      b.querySelector('.ic').textContent = v.muted ? 'volume_off' : 'volume_up';
+      b.querySelector('span:last-child').textContent = v.muted ? b.dataset.on : b.dataset.off;
+      if (!v.muted && v.paused) { pauseManuelle = false; lecture(); }
+    });
+    if (!videoPermise() || !('IntersectionObserver' in window)) return;
+    v.addEventListener('click', function () { if (v.paused) { pauseManuelle = false; lecture(); } else { pauseManuelle = true; v.pause(); } });
+    // Démarre dès qu'elle apparaît pendant le défilement, depuis le début la première fois
     new IntersectionObserver(function (en) {
-      if (en[0].isIntersecting) { if (!pauseManuelle) { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); } }
-      else v.pause();
-    }, { threshold: 0.4 }).observe(v);
+      if (en[0].isIntersecting) {
+        if (!dejaVue) { dejaVue = true; try { v.currentTime = 0; } catch (e) {} }
+        if (!pauseManuelle) lecture();
+      } else v.pause();
+    }, { threshold: 0.15 }).observe(v);
   }
 
   function boutonFlottant() {

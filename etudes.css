@@ -284,10 +284,38 @@ html[dir="rtl"] .e-sticky { padding: 0 16px 0 22px; }
 .e-video-txt ul { list-style: none; display: grid; gap: 12px; padding: 0; margin: 4px 0 8px; }
 .e-video-txt li { display: flex; align-items: center; gap: 10px; font-weight: 600; }
 .e-video-txt li .ic { color: var(--dore); }
-.e-video-tel { justify-self: center; width: min(100%, 340px); aspect-ratio: 9 / 16; border-radius: 40px; padding: 10px; background: #050f19;
+.e-video-tel { position: relative; justify-self: center; width: min(100%, 340px); aspect-ratio: 9 / 16; border-radius: 40px; padding: 10px; background: #050f19;
   box-shadow: 0 0 0 2px rgba(255,255,255,.08), 0 40px 80px rgba(0,0,0,.45), 0 0 120px rgba(246,185,26,.12); }
 .e-video { width: 100%; height: 100%; object-fit: cover; border-radius: 30px; display: block; background: var(--nuit); cursor: pointer; }
 @media (max-width: 860px) {
   .e-video-sec { grid-template-columns: 1fr; }
   .e-video-tel { width: min(78vw, 320px); order: -1; }
+}
+
+.e-son { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 18px; border: 0; border-radius: 999px; background: var(--dore); color: var(--nuit); font-family: inherit; font-size: 14px; font-weight: 700; line-height: 1;
+  cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,.35); white-space: nowrap; }
+.e-son[aria-pressed="true"] { background: rgba(255,255,255,.92); }
+.e-son .ic { font-size: 20px; }
+
+/* 29/11/2026 : page raccourcie. Prix public « à partir de 400 € » */
+.e-prix { width: 100%; max-width: 640px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: clamp(22px, 3vw, 32px); border-radius: 26px; background: rgba(246,185,26,.08); border: 1px solid rgba(246,185,26,.45); }
+.e-prix > span { font-size: 15px; font-weight: 600; color: #C9D8E4; }
+.e-prix strong { font-size: clamp(48px, 6vw, 72px); font-weight: 800; letter-spacing: -.02em; color: var(--dore); line-height: 1; }
+.e-prix p { font-size: 13.5px; line-height: 1.55; color: #B9CCDA; max-width: 480px; margin-bottom: 8px; }
+.serv-grid { grid-template-columns: repeat(3, 1fr); }
+.serv-txt { display: flex; flex-direction: column; gap: 6px; }
+@media (max-width: 1000px) { .serv-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) {
+  .serv-grid { grid-template-columns: 1fr; gap: 8px; }
+  .serv { flex-direction: row; align-items: flex-start; gap: 14px; padding: 14px 16px; }
+  .serv-haut .serv-n { display: none; }
+  .serv-ic { width: 38px; height: 38px; border-radius: 12px; flex: none; }
+  .serv h3 { font-size: 16px; }
+  .serv p { font-size: 13px; }
+  /* Pays : cartes qui défilent de côté */
+  .e-pays-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding: 4px 2px 14px; margin-inline: calc(var(--pad-x) * -1); padding-inline: var(--pad-x); scrollbar-width: none; }
+  .e-pays-grid::-webkit-scrollbar { display: none; }
+  .e-pays-grid .pays { flex: 0 0 82%; scroll-snap-align: center; }
+  .e-pays-grid .pays ul { display: none; }
 }
