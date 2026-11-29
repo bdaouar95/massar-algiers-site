@@ -319,3 +319,7 @@ html[dir="rtl"] .e-sticky { padding: 0 16px 0 22px; }
   .e-pays-grid .pays { flex: 0 0 82%; scroll-snap-align: center; }
   .e-pays-grid .pays ul { display: none; }
 }
+
+/* 29/11/2026 : en arabe, les bandes défilantes partaient hors écran (sens droite à gauche). On garde le défilement en sens normal, le texte reste en arabe */
+.e-galerie-bande, .e-defile { direction: ltr; }
+html[dir="rtl"] .e-galerie-piste figcaption, html[dir="rtl"] .e-defile span { direction: rtl; }
