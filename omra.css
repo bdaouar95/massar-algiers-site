@@ -1,0 +1,33 @@
+/* Massar 2027 : page Omra. Complète landing.css et etudes.css. */
+
+.grille-incl { display: grid; gap: 12px; margin-top: 32px; }
+.carte-incl { display: flex; flex-direction: column; gap: 8px; padding: 22px 20px; border-radius: var(--rayon); background: var(--carte); border: 1px solid var(--bord-doux); }
+.carte-incl b { font-size: 17px; margin-top: 6px; }
+.carte-incl p { color: var(--texte-2); font-size: 14.5px; }
+@media (min-width: 640px) { .grille-incl { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { .grille-incl { grid-template-columns: repeat(4, 1fr); gap: 18px; } }
+
+.bande-omra { margin: 32px calc(var(--gouttiere) * -1) 0; padding: 0 var(--gouttiere) 6px; }
+.bande-omra img { width: 150px; height: 188px; }
+@media (min-width: 1000px) { .bande-omra { justify-content: center; margin-inline: 0; padding-inline: 0; } .bande-omra img { width: 160px; height: 200px; } }
+.centre-txt { text-align: center; font-family: var(--titre); font-style: italic; font-size: 18px; color: var(--or-clair); margin-top: 14px; }
+html[lang="ar"] .centre-txt { font-style: normal; }
+
+.grille-hotels { display: grid; gap: 16px; margin-top: 28px; }
+.carte-hotels { padding: 24px 22px; border-radius: 22px; background: radial-gradient(120% 90% at 0% 0%, #1A4166 0%, var(--carte) 60%); border: 1px solid var(--bord); }
+.carte-hotels small { color: var(--or); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+html[lang="ar"] .carte-hotels small { letter-spacing: 0; font-size: 14px; }
+.liste-hotels { list-style: none; padding: 0; margin: 12px 0 0; }
+.liste-hotels li { display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-bottom: 1px solid var(--bord-doux); }
+.liste-hotels li:last-child { border-bottom: 0; padding-bottom: 0; }
+.liste-hotels b { font-family: var(--titre); font-weight: 500; font-size: 24px; }
+.liste-hotels span { display: flex; align-items: center; gap: 6px; color: var(--texte-2); font-size: 14px; }
+.liste-hotels svg { width: 16px; height: 16px; color: var(--or); }
+@media (min-width: 800px) { .grille-hotels { grid-template-columns: 1fr 1fr; } }
+
+.grille-chambres { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+.chambre { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 20px; border-radius: var(--rayon); background: var(--carte); border: 1px solid var(--bord-doux); }
+.chambre-num { font-family: 'Newsreader', serif; font-size: 46px; line-height: 1; color: var(--or-clair); }
+.chambre b { font-size: 17px; margin-top: 8px; }
+.chambre small { color: var(--texte-2); font-size: 13.5px; }
+@media (min-width: 1000px) { .grille-chambres { grid-template-columns: repeat(4, 1fr); gap: 18px; } }
