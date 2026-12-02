@@ -8,7 +8,7 @@
     fr: {
       _title: 'Massar | Études, travail en Europe, voyages et Omra à Fouka',
       _wa: 'Bonjour Massar, je souhaite des informations pour mon projet. (site)',
-      navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages & billetterie', navOmra: 'Omra', navContact: 'Contact',
+      navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navContact: 'Contact',
       langBtn: 'عربي',
       pill: 'Agence de voyage agréée · 3 ans d’expérience',
       h1a: 'Votre projet à l’étranger,', h1b: 'de A à Z.',
@@ -51,7 +51,7 @@
     ar: {
       _title: 'مسار | الدراسة والعمل في أوروبا والأسفار والعمرة من فوكة',
       _wa: 'السلام عليكم، أريد معلومات عن مشروعي. (الموقع)',
-      navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار والتذاكر', navOmra: 'العمرة', navContact: 'اتصل بنا',
+      navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navContact: 'اتصل بنا',
       langBtn: 'Français',
       pill: 'وكالة أسفار معتمدة · 3 سنوات من الخبرة',
       h1a: 'مشروعك في الخارج،', h1b: 'من الألف إلى الياء.',

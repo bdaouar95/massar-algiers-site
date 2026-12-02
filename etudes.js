@@ -5,7 +5,7 @@
   document.documentElement.classList.add('js');
 
   var WA = '213660447167';   // WhatsApp principal du site (choix de Sedik, 29/11/2026)
-  var WA2 = '213559923709';  // WhatsApp du pôle études, affiché aussi en bas (« mets les deux », 29/11/2026)
+  var WA2 = '213796686428';  // 2e WhatsApp du pôle études (remplace l'ancien numéro en 0559, décision de Sedik du 02/12/2026)
 
   var PHOTOS_PAYS = ['roumanie-umf-iasi', 'espagne-universite-alicante', 'italie-universite-padoue', 'tchequie-universite-charles', 'bulgarie-universite-sofia', 'hongrie-universite-debrecen', 'chine-universite-tsinghua'];
     // Vraies photos de nos étudiants (avec leur accord)
@@ -31,7 +31,7 @@
   var C = {
     fr: {
       _title: 'Études à l’étranger | Massar Study (ex-Dartina Center)',
-      navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages & billetterie', navOmra: 'Omra', navConsult: 'Consultation', devisFlot: 'Devis gratuit',
+      navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Consultation', devisFlot: 'Devis gratuit',
       langBtn: 'عربي', footTag: 'Agence de voyage agréée à Fouka, Tipaza.', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.', credits: 'Crédits photos',
       pill: 'Massar Study · ex-Dartina Center',
       h1a: 'Étudier en', h1b: 'en licence ou en master.', rot: ['Roumanie', 'Espagne', 'Italie', 'Tchéquie', 'Bulgarie', 'Hongrie', 'Chine'],
@@ -87,7 +87,7 @@
     },
     ar: {
       _title: 'الدراسة في الخارج | Massar Study (سابقاً Dartina Center)',
-      navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار والتذاكر', navOmra: 'العمرة', navConsult: 'الاستشارة', devisFlot: 'عرض سعر مجاني',
+      navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'الاستشارة', devisFlot: 'عرض سعر مجاني',
       langBtn: 'Français', footTag: 'وكالة أسفار معتمدة بفوكة، تيبازة.', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.', credits: 'حقوق الصور',
       pill: 'Massar Study · سابقاً Dartina Center',
       h1a: 'ادرس في', h1b: 'ليسانس أو ماستر.', rot: ['رومانيا', 'إسبانيا', 'إيطاليا', 'التشيك', 'بلغاريا', 'المجر', 'الصين'],
@@ -247,7 +247,7 @@
           '<p class="form-hint">' + esc(t.fHint) + '</p>' +
           '<div class="deux-wa"><p>' + esc(t.ouDirect) + '</p>' +
             '<a target="_blank" rel="noopener" href="' + wa(t.msgGen) + '">' + svg('ico-wa') + '<span dir="ltr">0660 44 71 67</span></a>' +
-            '<a target="_blank" rel="noopener" href="' + wa(t.msgGen, WA2) + '">' + svg('ico-wa') + '<span dir="ltr">0559 92 37 09</span></a>' +
+            '<a target="_blank" rel="noopener" href="' + wa(t.msgGen, WA2) + '">' + svg('ico-wa') + '<span dir="ltr">0796 68 64 28</span></a>' +
           '</div>' +
         '</form>' +
       '</div></section>';

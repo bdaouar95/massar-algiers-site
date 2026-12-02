@@ -1,0 +1,17 @@
+/* Massar 2027 : pages Voyages et Travail en Europe. Complète landing.css, etudes.css et omra.css. */
+
+/* Voyages : 4 destinations, 2 colonnes sur ordinateur */
+@media (min-width: 1000px) { .grille-voyages { grid-template-columns: 1fr 1fr; } }
+
+/* Travail : cartes pays sans photo */
+.grille-pays-travail { display: grid; gap: 12px; margin-top: 32px; }
+.carte-pays-travail { display: flex; flex-direction: column; gap: 8px; padding: 22px 20px; border-radius: var(--rayon); background: radial-gradient(120% 90% at 0% 0%, #1A4166 0%, var(--carte) 60%); border: 1px solid var(--bord-doux); }
+html[dir="rtl"] .carte-pays-travail { background: radial-gradient(120% 90% at 100% 0%, #1A4166 0%, var(--carte) 60%); }
+.pt-num { font-family: 'Newsreader', serif; font-size: 15px; color: var(--or); letter-spacing: .08em; }
+.carte-pays-travail h3 { margin: 0; font-family: var(--titre); font-weight: 500; font-size: 28px; line-height: 1.15; }
+.carte-pays-travail p { color: var(--texte-2); font-size: 14.5px; }
+@media (min-width: 640px) { .grille-pays-travail { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { .grille-pays-travail { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+
+/* Grille de 3 cartes (profils) */
+@media (min-width: 1000px) { .grille-incl.grille-3 { grid-template-columns: repeat(3, 1fr); } }
