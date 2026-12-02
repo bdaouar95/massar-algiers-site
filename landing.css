@@ -253,3 +253,8 @@ html[lang="ar"] .pied-titre { letter-spacing: 0; }
 .carte-confiance .gros-sous { font-size: 15px; margin-top: 10px; }
 @media (min-width: 640px) { .engagements.quatre { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1000px) { .engagements.quatre { grid-template-columns: repeat(4, 1fr); } }
+
+/* iOS en mode économie d'énergie : pas de bouton ▶ par-dessus la vidéo de fond, l'image fixe reste visible */
+.hero-video::-webkit-media-controls,
+.hero-video::-webkit-media-controls-start-playback-button,
+.hero-video::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; }

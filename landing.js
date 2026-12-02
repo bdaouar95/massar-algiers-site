@@ -154,4 +154,14 @@
   } else {
     elems.forEach(function (el) { el.classList.add('vu'); });
   }
+  // Vidéo de fond bloquée (iPhone en mode économie d'énergie, navigateur de WhatsApp) : on la relance au premier geste
+  (function () {
+    function tenter() {
+      document.querySelectorAll('video.hero-video').forEach(function (v) {
+        if (v.paused && v.querySelector('source')) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      });
+    }
+    tenter();
+    ['touchstart', 'scroll', 'click'].forEach(function (ev) { window.addEventListener(ev, tenter, { passive: true, once: true }); });
+  })();
 })();
