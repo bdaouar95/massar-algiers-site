@@ -1,6 +1,6 @@
 # Site Massar 2027 (direction « Nuit & Or »)
 
-Site statique bilingue français / arabe, sans outil de construction. En ligne sur GitHub Pages : https://bdaouar95.github.io/massar-algiers-site/ (dépôt public `massar-algiers-site` : ne jamais rien y mettre de privé).
+Site statique bilingue français / arabe, sans outil de construction. En ligne sur https://massar-agency.com (GitHub Pages, domaine acheté chez Hostinger le 02/12/2026, renouvellement à 19,99 $ en déc. 2027 : transférer chez Cloudflare avant). Dépôt public `massar-algiers-site` : ne jamais rien y mettre de privé. Le fichier `CNAME` (nom de domaine) ne doit jamais être supprimé.
 
 ## Les pages
 
@@ -35,7 +35,7 @@ Changer le numéro `?v=` des fichiers CSS et JS dans les pages HTML (la date du 
 
 ## Aperçus de partage (WhatsApp, Facebook)
 
-Images 1200 × 630 dans `assets/og/`. Les adresses `og:image`, `og:url` et `canonical` sont écrites en entier : **à changer si le site passe sur un nom de domaine**.
+Images 1200 × 630 dans `assets/og/`. Les adresses `og:image`, `og:url` et `canonical` sont écrites en entier : à changer si le domaine change.
 
 ## Dossiers d'images
 
