@@ -7,7 +7,6 @@
   document.documentElement.classList.add('js');
 
   var WA = '213660447167';   // numéro principal du site
-  var WA2 = '213796686428';  // 2e numéro, pôles études et travail (décision du 02/12/2026)
 
   var C = {
     fr: {
@@ -224,7 +223,6 @@
           '<p class="form-hint">' + esc(t.fHint) + '</p>' +
           '<div class="deux-wa"><p>' + esc(t.ouDirect) + '</p>' +
             '<a target="_blank" rel="noopener" href="' + wa(t.msgGen) + '">' + svg('ico-wa') + '<span dir="ltr">0660 44 71 67</span></a>' +
-            '<a target="_blank" rel="noopener" href="' + wa(t.msgGen, WA2) + '">' + svg('ico-wa') + '<span dir="ltr">0796 68 64 28</span></a>' +
           '</div>' +
         '</form>' +
       '</div></section>';

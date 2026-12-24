@@ -5,7 +5,6 @@
   document.documentElement.classList.add('js');
 
   var WA = '213660447167';   // WhatsApp principal du site (choix de Sedik, 29/11/2026)
-  var WA2 = '213796686428';  // 2e WhatsApp du pôle études (remplace l'ancien numéro en 0559, décision de Sedik du 02/12/2026)
 
   var PHOTOS_PAYS = ['roumanie-umf-iasi', 'espagne-universite-alicante', 'italie-universite-padoue', 'tchequie-universite-charles', 'bulgarie-universite-sofia', 'hongrie-universite-debrecen', 'chine-universite-tsinghua'];
     // Vraies photos de nos étudiants (avec leur accord)
@@ -247,7 +246,6 @@
           '<p class="form-hint">' + esc(t.fHint) + '</p>' +
           '<div class="deux-wa"><p>' + esc(t.ouDirect) + '</p>' +
             '<a target="_blank" rel="noopener" href="' + wa(t.msgGen) + '">' + svg('ico-wa') + '<span dir="ltr">0660 44 71 67</span></a>' +
-            '<a target="_blank" rel="noopener" href="' + wa(t.msgGen, WA2) + '">' + svg('ico-wa') + '<span dir="ltr">0796 68 64 28</span></a>' +
           '</div>' +
         '</form>' +
       '</div></section>';

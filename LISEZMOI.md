@@ -23,10 +23,10 @@ Site statique bilingue français / arabe, sans outil de construction. En ligne s
 - Crédits des photos Wikimedia obligatoires (liste `CREDITS` dans `etudes.js` et `voyages.js`)
 - Illustrations Higgsfield (`assets/img`, `assets/omra`) : jamais présentées comme des photos de clients
 
-## Numéros (décision du 02/12/2026)
+## Numéros (mis à jour le 24/12/2026)
 
 - Principal partout : 0660 44 71 67 (WhatsApp)
-- Études et Travail : 2e numéro 0796 68 64 28
+- Études et Travail : 0660 44 71 67 (numéro unique)
 - Voyages et Omra : 2e numéro 0660 88 42 29
 
 ## Après chaque modification
