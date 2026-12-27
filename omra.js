@@ -11,7 +11,7 @@
 
   var C = {
     fr: {
-      _title: 'Omra | Massar Algiers Travel Agency, Fouka',
+      _title: 'Omra | Massar Algiers Travel Agency, Alger-Centre et Fouka',
       navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Réserver',
       langBtn: 'عربي', footTag: 'Agence de voyage agréée. Bureaux à Alger-Centre et à Fouka (Tipaza).', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.',
       devisFlot: 'Devis gratuit',
@@ -27,7 +27,7 @@
         ['ico-lieu', 'Séjour à Médine', 'Un séjour à Médine dans chaque programme, près de la mosquée du Prophète.'],
         ['ico-conseiller', 'Accompagnement complet', 'Préparation des documents, conseils avant le départ et suivi pendant le voyage.']
       ],
-      momentsTxt: 'Chaque Omra commence à Fouka.',
+      momentsTxt: 'Chaque Omra commence à Alger-Centre ou à Fouka.',
       hotelsPill: 'Hébergement', hotelsH1: 'Des hôtels choisis', hotelsH2: 'pour leur proximité.',
       hotelsIntro: 'Exemples d’hôtels de nos derniers départs. Les hôtels de chaque départ sont confirmés par écrit au moment de la réservation.',
       mecque: 'À La Mecque', medine: 'À Médine',
@@ -39,7 +39,7 @@
       etPill: 'Réservation', etH1: 'Quatre étapes,', etH2: 'l’esprit tranquille.', etape: 'Étape',
       etapes: [
         ['Devis gratuit', 'Vous nous écrivez : on vous propose les prochains départs, les hôtels et les chambres disponibles.'],
-        ['Réservation à l’agence', 'Contrat écrit signé à Fouka avant tout paiement.'],
+        ['Réservation à l’agence', 'Contrat écrit signé à Alger-Centre ou à Fouka avant tout paiement.'],
         ['Préparation', 'On prépare avec vous les documents et on vous donne tous les conseils avant le départ.'],
         ['Départ et retour', 'Vous partez l’esprit tranquille, et l’agence reste joignable pendant tout le voyage.']
       ],
@@ -48,7 +48,7 @@
         ['Quand sont les prochains départs ?', 'Les dates changent selon les saisons et les places disponibles. Écrivez-nous sur WhatsApp : on vous envoie les prochains départs avec un devis gratuit.'],
         ['Quels documents faut-il ?', 'Un passeport valide en général au moins 6 mois après le retour, et des photos d’identité. On vérifie avec vous la liste complète au moment de la réservation.'],
         ['Peut-on partir en famille ?', 'Oui. Les chambres triples, quadruples et quintuples permettent de voyager en famille ou entre proches.'],
-        ['Comment se passe le paiement ?', 'À l’agence de Fouka, après la signature d’un contrat écrit qui détaille le programme. Aucun paiement en ligne.']
+        ['Comment se passe le paiement ?', 'À notre bureau d’Alger-Centre ou de Fouka, après la signature d’un contrat écrit qui détaille le programme. Aucun paiement en ligne.']
       ],
       fPill: 'Devis gratuit', fH1: 'Votre Omra', fH2: 'commence ici.',
       fTxt: 'Remplissez ces quelques lignes. Le bouton ouvre WhatsApp avec votre demande déjà rédigée, et un conseiller vous répond.',
@@ -60,7 +60,7 @@
       msgForm: 'Bonjour Massar, voici ma demande de devis pour la Omra :', msgGen: 'Bonjour Massar, je souhaite un devis pour la Omra. (site)'
     },
     ar: {
-      _title: 'العمرة | Massar Algiers Travel Agency، فوكة',
+      _title: 'العمرة | Massar Algiers Travel Agency، الجزائر الوسطى وفوكة',
       navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'الحجز',
       langBtn: 'Français', footTag: 'وكالة أسفار معتمدة. مكتبانا في الجزائر الوسطى وفوكة (تيبازة).', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.',
       devisFlot: 'عرض سعر مجاني',
@@ -76,7 +76,7 @@
         ['ico-lieu', 'إقامة في المدينة المنورة', 'إقامة في المدينة المنورة ضمن كل برنامج، قرب المسجد النبوي.'],
         ['ico-conseiller', 'مرافقة كاملة', 'تحضير الوثائق، ونصائح قبل السفر، ومتابعة طوال الرحلة.']
       ],
-      momentsTxt: 'كل عمرة تبدأ من فوكة.',
+      momentsTxt: 'كل عمرة تبدأ من الجزائر الوسطى أو فوكة.',
       hotelsPill: 'الإقامة', hotelsH1: 'فنادق مختارة', hotelsH2: 'لقربها من الحرم.',
       hotelsIntro: 'أمثلة من فنادق رحلاتنا الأخيرة. تُؤكَّد فنادق كل رحلة كتابياً عند الحجز.',
       mecque: 'في مكة المكرمة', medine: 'في المدينة المنورة',
@@ -88,7 +88,7 @@
       etPill: 'الحجز', etH1: 'أربع مراحل،', etH2: 'وبال مطمئن.', etape: 'المرحلة',
       etapes: [
         ['عرض سعر مجاني', 'تراسلوننا، فنقترح عليكم الرحلات القادمة والفنادق والغرف المتوفرة.'],
-        ['الحجز في الوكالة', 'عقد مكتوب يوقَّع في فوكة قبل أي دفع.'],
+        ['الحجز في الوكالة', 'عقد مكتوب يوقَّع في الجزائر الوسطى أو فوكة قبل أي دفع.'],
         ['التحضير', 'نحضّر معكم الوثائق ونقدم لكم كل النصائح قبل السفر.'],
         ['الذهاب والعودة', 'تسافرون مطمئنين، وتبقى الوكالة على تواصل معكم طوال الرحلة.']
       ],
@@ -97,7 +97,7 @@
         ['متى الرحلات القادمة؟', 'تتغير التواريخ حسب المواسم والأماكن المتوفرة. راسلونا عبر واتساب لنرسل لكم الرحلات القادمة مع عرض سعر مجاني.'],
         ['ما الوثائق المطلوبة؟', 'جواز سفر صالح عادةً لستة أشهر على الأقل بعد العودة، وصور شمسية. نراجع معكم القائمة الكاملة عند الحجز.'],
         ['هل يمكن السفر مع العائلة؟', 'نعم. الغرف الثلاثية والرباعية والخماسية تتيح السفر مع العائلة أو الأقارب.'],
-        ['كيف يتم الدفع؟', 'في وكالتنا بفوكة، بعد توقيع عقد مكتوب يفصّل البرنامج. لا دفع عبر الإنترنت.']
+        ['كيف يتم الدفع؟', 'في مكتبنا بالجزائر الوسطى أو بفوكة، بعد توقيع عقد مكتوب يفصّل البرنامج. لا دفع عبر الإنترنت.']
       ],
       fPill: 'عرض سعر مجاني', fH1: 'عمرتكم', fH2: 'تبدأ من هنا.',
       fTxt: 'املؤوا هذه الأسطر. يفتح الزر واتساب مع طلبكم جاهزاً، ويرد عليكم مستشار.',

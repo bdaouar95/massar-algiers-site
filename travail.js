@@ -10,7 +10,7 @@
 
   var C = {
     fr: {
-      _title: 'Travail en Europe | Massar, agence agréée à Fouka',
+      _title: 'Travail en Europe | Massar, agence agréée à Alger-Centre et Fouka',
       navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Mon profil',
       langBtn: 'عربي', footTag: 'Agence de voyage agréée. Bureaux à Alger-Centre et à Fouka (Tipaza).', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.',
       devisFlot: 'Profil gratuit',
@@ -45,7 +45,7 @@
       engPill: 'Nos engagements', engH1: 'Un départ sérieux,', engH2: 'en toute transparence.',
       eng: [
         ['ico-agree', 'Agences agréées uniquement', 'Nous travaillons seulement avec des agences de recrutement européennes dont nous vérifions la licence.'],
-        ['ico-contrat', 'Contrat écrit avant tout paiement', 'Signé à l’agence de Fouka, il détaille chaque service.'],
+        ['ico-contrat', 'Contrat écrit avant tout paiement', 'Signé à Alger-Centre ou à Fouka, il détaille chaque service.'],
         ['ico-loi', 'Procédure officielle', 'Permis de travail délivré par le pays d’accueil, puis visa de travail à l’ambassade.'],
         ['ico-conseiller', 'Un conseiller dédié', 'Le même interlocuteur, de l’étude du profil jusqu’au départ.']
       ],
@@ -53,7 +53,7 @@
       etapes: [
         ['Profil gratuit', 'Vous nous envoyez votre profil : on étudie votre métier, votre expérience et vos langues.'],
         ['Proposition', 'On vous oriente vers un pays et une démarche adaptés, selon les besoins de nos partenaires agréés.'],
-        ['Contrat à l’agence', 'Contrat écrit signé à Fouka avant tout paiement.'],
+        ['Contrat à l’agence', 'Contrat écrit signé à Alger-Centre ou à Fouka avant tout paiement.'],
         ['Dossier, visa et départ', 'Dossier, traductions, rendez-vous, visa, billet : on avance avec vous jusqu’à l’arrivée.']
       ],
       faqPill: 'Questions fréquentes', faqH1: 'Vos questions,', faqH2: 'nos réponses.',
@@ -76,7 +76,7 @@
       msgForm: 'Bonjour Massar, voici mon profil pour travailler en Europe :', msgGen: 'Bonjour Massar, je souhaite des informations pour travailler en Europe. (site)'
     },
     ar: {
-      _title: 'العمل في أوروبا | Massar، وكالة معتمدة بفوكة',
+      _title: 'العمل في أوروبا | Massar، وكالة معتمدة بالجزائر الوسطى وفوكة',
       navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'ملفي',
       langBtn: 'Français', footTag: 'وكالة أسفار معتمدة. مكتبانا في الجزائر الوسطى وفوكة (تيبازة).', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.',
       devisFlot: 'دراسة ملف مجانية',
@@ -111,7 +111,7 @@
       engPill: 'التزاماتنا', engH1: 'سفر جاد،', engH2: 'بكل شفافية.',
       eng: [
         ['ico-agree', 'وكالات معتمدة فقط', 'نتعامل فقط مع وكالات توظيف أوروبية نتحقق من رخصتها.'],
-        ['ico-contrat', 'عقد مكتوب قبل أي دفع', 'يوقَّع في وكالتنا بفوكة ويفصّل كل خدمة.'],
+        ['ico-contrat', 'عقد مكتوب قبل أي دفع', 'يوقَّع في مكتبنا بالجزائر الوسطى أو بفوكة ويفصّل كل خدمة.'],
         ['ico-loi', 'إجراءات رسمية', 'رخصة عمل يمنحها بلد الاستقبال، ثم تأشيرة عمل من السفارة.'],
         ['ico-conseiller', 'مستشار خاص بكم', 'نفس المحاور من دراسة الملف إلى يوم السفر.']
       ],
@@ -119,7 +119,7 @@
       etapes: [
         ['دراسة ملف مجانية', 'ترسلون لنا ملفكم: ندرس حرفتكم وخبرتكم ولغاتكم.'],
         ['الاقتراح', 'نوجهكم إلى بلد وإجراء مناسبين، حسب احتياجات شركائنا المعتمدين.'],
-        ['العقد في الوكالة', 'عقد مكتوب يوقَّع في فوكة قبل أي دفع.'],
+        ['العقد في الوكالة', 'عقد مكتوب يوقَّع في الجزائر الوسطى أو فوكة قبل أي دفع.'],
         ['الملف والتأشيرة والسفر', 'الملف، الترجمات، المواعيد، التأشيرة، التذكرة: نرافقكم حتى الوصول.']
       ],
       faqPill: 'أسئلة شائعة', faqH1: 'أسئلتكم،', faqH2: 'وأجوبتنا.',

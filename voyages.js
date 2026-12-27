@@ -16,13 +16,13 @@
 
   var C = {
     fr: {
-      _title: 'Voyages & billetterie | Massar Algiers Travel Agency, Fouka',
+      _title: 'Voyages & billetterie | Massar Algiers Travel Agency, Alger-Centre et Fouka',
       navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Réserver',
       langBtn: 'عربي', footTag: 'Agence de voyage agréée. Bureaux à Alger-Centre et à Fouka (Tipaza).', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.', credits: 'Crédits photos',
       devisFlot: 'Devis gratuit',
       pill: 'Voyages organisés · billetterie · visas',
       h1a: 'Partez l’esprit léger,', h1b: 'on s’occupe du reste.',
-      sub: 'Voyages organisés, billets d’avion et de bateau, visas touristiques. Un seul interlocuteur à Fouka, du devis au retour.',
+      sub: 'Voyages organisés, billets d’avion et de bateau, visas touristiques. Un seul interlocuteur, à Alger-Centre ou à Fouka, du devis au retour.',
       btn: 'Demander un programme', btnWa: 'WhatsApp',
       defile: ['Turquie', 'Tunisie', 'Sahara algérien', 'Malaisie', 'Indonésie', 'Billets d’avion', 'Billets de bateau', 'Visas touristiques'],
       destPill: 'Destinations', destH1: 'Nos voyages', destH2: 'les plus demandés.',
@@ -45,7 +45,7 @@
       etapes: [
         ['Votre demande', 'Destination, dates, nombre de personnes : vous nous écrivez sur WhatsApp ou passez à l’agence.'],
         ['Programme et devis', 'On vous envoie le programme détaillé et un devis gratuit.'],
-        ['Réservation à l’agence', 'Contrat écrit signé à Fouka avant tout paiement.'],
+        ['Réservation à l’agence', 'Contrat écrit signé à Alger-Centre ou à Fouka avant tout paiement.'],
         ['Bon voyage', 'Billets et documents remis avant le départ, et l’agence reste joignable pendant le voyage.']
       ],
       faqPill: 'Questions fréquentes', faqH1: 'Vos questions,', faqH2: 'nos réponses.',
@@ -53,7 +53,7 @@
         ['Pourquoi les prix ne sont pas affichés ?', 'Les prix changent selon la date, l’hôtel et le nombre de places. Pour vous donner un prix juste, on vous envoie un devis gratuit et à jour sur WhatsApp.'],
         ['Peut-on organiser un voyage sur mesure ?', 'Oui. Dites-nous la destination, vos dates et votre budget : on vous propose un programme adapté.'],
         ['Vous vendez seulement des billets ?', 'Oui, vous pouvez réserver uniquement un billet d’avion ou de bateau, sans voyage organisé.'],
-        ['Comment se passe le paiement ?', 'À l’agence de Fouka, après la signature d’un contrat écrit. Aucun paiement en ligne.']
+        ['Comment se passe le paiement ?', 'À notre bureau d’Alger-Centre ou de Fouka, après la signature d’un contrat écrit. Aucun paiement en ligne.']
       ],
       fPill: 'Devis gratuit', fH1: 'Votre prochain voyage', fH2: 'commence ici.',
       fTxt: 'Remplissez ces quelques lignes. Le bouton ouvre WhatsApp avec votre demande déjà rédigée, et un conseiller vous répond.',
@@ -68,13 +68,13 @@
       msgDest: 'Bonjour Massar, je souhaite le programme pour : '
     },
     ar: {
-      _title: 'الأسفار والتذاكر | Massar Algiers Travel Agency، فوكة',
+      _title: 'الأسفار والتذاكر | Massar Algiers Travel Agency، الجزائر الوسطى وفوكة',
       navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'الحجز',
       langBtn: 'Français', footTag: 'وكالة أسفار معتمدة. مكتبانا في الجزائر الوسطى وفوكة (تيبازة).', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.', credits: 'حقوق الصور',
       devisFlot: 'عرض سعر مجاني',
       pill: 'رحلات منظمة · تذاكر · تأشيرات',
       h1a: 'سافروا مرتاحين،', h1b: 'ونحن نتكفل بالباقي.',
-      sub: 'رحلات منظمة، تذاكر الطيران والباخرة، وتأشيرات سياحية. محاور واحد في فوكة، من عرض السعر إلى العودة.',
+      sub: 'رحلات منظمة، تذاكر الطيران والباخرة، وتأشيرات سياحية. محاور واحد في الجزائر الوسطى أو فوكة، من عرض السعر إلى العودة.',
       btn: 'اطلبوا البرنامج', btnWa: 'واتساب',
       defile: ['تركيا', 'تونس', 'الصحراء الجزائرية', 'ماليزيا', 'إندونيسيا', 'تذاكر الطيران', 'تذاكر الباخرة', 'تأشيرات سياحية'],
       destPill: 'الوجهات', destH1: 'رحلاتنا', destH2: 'الأكثر طلباً.',
@@ -97,7 +97,7 @@
       etapes: [
         ['طلبكم', 'الوجهة والتواريخ وعدد الأشخاص: راسلونا عبر واتساب أو زورونا في الوكالة.'],
         ['البرنامج وعرض السعر', 'نرسل لكم البرنامج المفصل وعرض سعر مجاني.'],
-        ['الحجز في الوكالة', 'عقد مكتوب يوقَّع في فوكة قبل أي دفع.'],
+        ['الحجز في الوكالة', 'عقد مكتوب يوقَّع في الجزائر الوسطى أو فوكة قبل أي دفع.'],
         ['رحلة سعيدة', 'تُسلَّم لكم التذاكر والوثائق قبل السفر، وتبقى الوكالة على تواصل معكم طوال الرحلة.']
       ],
       faqPill: 'أسئلة شائعة', faqH1: 'أسئلتكم،', faqH2: 'وأجوبتنا.',
@@ -105,7 +105,7 @@
         ['لماذا لا تظهر الأسعار؟', 'تتغير الأسعار حسب التاريخ والفندق وعدد الأماكن. لنعطيكم سعراً دقيقاً، نرسل لكم عرض سعر مجانياً ومحدّثاً عبر واتساب.'],
         ['هل يمكن تنظيم رحلة حسب الطلب؟', 'نعم. أخبرونا بالوجهة والتواريخ والميزانية، ونقترح عليكم برنامجاً مناسباً.'],
         ['هل تبيعون التذاكر فقط؟', 'نعم، يمكنكم حجز تذكرة طيران أو باخرة فقط، دون رحلة منظمة.'],
-        ['كيف يتم الدفع؟', 'في وكالتنا بفوكة، بعد توقيع عقد مكتوب. لا دفع عبر الإنترنت.']
+        ['كيف يتم الدفع؟', 'في مكتبنا بالجزائر الوسطى أو بفوكة، بعد توقيع عقد مكتوب. لا دفع عبر الإنترنت.']
       ],
       fPill: 'عرض سعر مجاني', fH1: 'رحلتكم القادمة', fH2: 'تبدأ من هنا.',
       fTxt: 'املؤوا هذه الأسطر. يفتح الزر واتساب مع طلبكم جاهزاً، ويرد عليكم مستشار.',
