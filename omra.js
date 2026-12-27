@@ -13,7 +13,7 @@
     fr: {
       _title: 'Omra | Massar Algiers Travel Agency, Fouka',
       navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Réserver',
-      langBtn: 'عربي', footTag: 'Agence de voyage agréée à Fouka, Tipaza.', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.',
+      langBtn: 'عربي', footTag: 'Agence de voyage agréée. Bureaux à Alger-Centre et à Fouka (Tipaza).', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.',
       devisFlot: 'Devis gratuit',
       pill: 'Omra · départs depuis l’Algérie',
       h1a: 'Votre Omra,', h1b: 'en toute sérénité.',
@@ -62,7 +62,7 @@
     ar: {
       _title: 'العمرة | Massar Algiers Travel Agency، فوكة',
       navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'الحجز',
-      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة بفوكة، تيبازة.', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.',
+      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة. مكتبانا في الجزائر الوسطى وفوكة (تيبازة).', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.',
       devisFlot: 'عرض سعر مجاني',
       pill: 'العمرة · رحلات من الجزائر',
       h1a: 'عمرتكم،', h1b: 'براحة بال.',

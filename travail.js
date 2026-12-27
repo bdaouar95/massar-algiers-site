@@ -12,7 +12,7 @@
     fr: {
       _title: 'Travail en Europe | Massar, agence agréée à Fouka',
       navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Mon profil',
-      langBtn: 'عربي', footTag: 'Agence de voyage agréée à Fouka, Tipaza.', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.',
+      langBtn: 'عربي', footTag: 'Agence de voyage agréée. Bureaux à Alger-Centre et à Fouka (Tipaza).', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.',
       devisFlot: 'Profil gratuit',
       pill: 'Travail en Europe · voie officielle',
       h1a: 'Travailler en Europe,', h1b: 'par la voie officielle.',
@@ -61,7 +61,7 @@
         ['Faut-il parler la langue du pays ?', 'Pas toujours. Pour beaucoup de postes, des bases suffisent au départ. Pour l’Allemagne et les profils qualifiés, un niveau de langue est demandé.'],
         ['Combien de temps faut-il ?', 'Il faut compter plusieurs mois : le permis de travail est délivré par le pays d’accueil, puis le visa par l’ambassade. On vous donne un calendrier par écrit.'],
         ['Est-ce une démarche légale ?', 'Oui. Nous passons uniquement par la voie officielle : permis de travail du pays d’accueil, puis visa de travail.'],
-        ['Où se trouve l’agence ?', 'Cité Ali Ammari, à Fouka (Tipaza). Venez nous rencontrer avant de signer quoi que ce soit.']
+        ['Où se trouve l’agence ?', 'Nous avons deux bureaux : 8 place Emir Abdelkader, à Alger-Centre, et Cité Ali Ammari, à Fouka (Tipaza). Venez nous rencontrer avant de signer quoi que ce soit.']
       ],
       fPill: 'Profil gratuit', fH1: 'Votre projet en Europe', fH2: 'commence ici.',
       fTxt: 'Remplissez ces quelques lignes. Le bouton ouvre WhatsApp avec votre profil déjà rédigé, et un conseiller vous répond.',
@@ -78,7 +78,7 @@
     ar: {
       _title: 'العمل في أوروبا | Massar، وكالة معتمدة بفوكة',
       navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'ملفي',
-      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة بفوكة، تيبازة.', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.',
+      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة. مكتبانا في الجزائر الوسطى وفوكة (تيبازة).', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.',
       devisFlot: 'دراسة ملف مجانية',
       pill: 'العمل في أوروبا · بالطريق الرسمي',
       h1a: 'العمل في أوروبا،', h1b: 'بالطريق الرسمي.',
@@ -127,7 +127,7 @@
         ['هل يجب أن أتكلم لغة البلد؟', 'ليس دائماً. في كثير من المناصب تكفي أساسيات اللغة في البداية. أما ألمانيا والملفات المؤهلة فيُطلب فيها مستوى في اللغة.'],
         ['كم تستغرق الإجراءات؟', 'عدة أشهر: يمنح بلد الاستقبال رخصة العمل، ثم تمنح السفارة التأشيرة. نعطيكم رزنامة مكتوبة.'],
         ['هل هذا الإجراء قانوني؟', 'نعم. نمر فقط بالطريق الرسمي: رخصة عمل من بلد الاستقبال، ثم تأشيرة عمل.'],
-        ['أين تقع الوكالة؟', 'حي علي عماري، فوكة (تيبازة). زورونا قبل توقيع أي شيء.']
+        ['أين تقع الوكالة؟', 'لدينا مكتبان: 8 ساحة الأمير عبد القادر، الجزائر الوسطى، وحي علي عماري، فوكة (تيبازة). زورونا قبل توقيع أي شيء.']
       ],
       fPill: 'دراسة ملف مجانية', fH1: 'مشروعكم في أوروبا', fH2: 'يبدأ من هنا.',
       fTxt: 'املؤوا هذه الأسطر. يفتح الزر واتساب مع ملفكم جاهزاً، ويرد عليكم مستشار.',

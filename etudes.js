@@ -31,7 +31,7 @@
     fr: {
       _title: 'Études à l’étranger | Massar Study (ex-Dartina Center)',
       navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Consultation', devisFlot: 'Devis gratuit',
-      langBtn: 'عربي', footTag: 'Agence de voyage agréée à Fouka, Tipaza.', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.', credits: 'Crédits photos',
+      langBtn: 'عربي', footTag: 'Agence de voyage agréée. Bureaux à Alger-Centre et à Fouka (Tipaza).', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.', credits: 'Crédits photos',
       pill: 'Massar Study · ex-Dartina Center',
       h1a: 'Étudier en', h1b: 'en licence ou en master.', rot: ['Roumanie', 'Espagne', 'Italie', 'Tchéquie', 'Bulgarie', 'Hongrie', 'Chine'],
       sub: 'Toutes les spécialités, avec une année prépa de langue si besoin. On choisit avec toi le pays et l’université, et on t’accompagne jusqu’au dépôt du visa.',
@@ -87,7 +87,7 @@
     ar: {
       _title: 'الدراسة في الخارج | Massar Study (سابقاً Dartina Center)',
       navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'الاستشارة', devisFlot: 'عرض سعر مجاني',
-      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة بفوكة، تيبازة.', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.', credits: 'حقوق الصور',
+      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة. مكتبانا في الجزائر الوسطى وفوكة (تيبازة).', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.', credits: 'حقوق الصور',
       pill: 'Massar Study · سابقاً Dartina Center',
       h1a: 'ادرس في', h1b: 'ليسانس أو ماستر.', rot: ['رومانيا', 'إسبانيا', 'إيطاليا', 'التشيك', 'بلغاريا', 'المجر', 'الصين'],
       sub: 'كل التخصصات، مع سنة تحضيرية للغة عند الحاجة. نختار معك البلد والجامعة ونرافقك حتى إيداع ملف التأشيرة.',

@@ -18,7 +18,7 @@
     fr: {
       _title: 'Voyages & billetterie | Massar Algiers Travel Agency, Fouka',
       navEtudes: 'Études', navTravail: 'Travail en Europe', navVoyages: 'Voyages', navOmra: 'Omra', navConsult: 'Réserver',
-      langBtn: 'عربي', footTag: 'Agence de voyage agréée à Fouka, Tipaza.', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.', credits: 'Crédits photos',
+      langBtn: 'عربي', footTag: 'Agence de voyage agréée. Bureaux à Alger-Centre et à Fouka (Tipaza).', footUniv: 'Nos univers', footFollow: 'Suivez-nous', rights: 'Tous droits réservés.', credits: 'Crédits photos',
       devisFlot: 'Devis gratuit',
       pill: 'Voyages organisés · billetterie · visas',
       h1a: 'Partez l’esprit léger,', h1b: 'on s’occupe du reste.',
@@ -70,7 +70,7 @@
     ar: {
       _title: 'الأسفار والتذاكر | Massar Algiers Travel Agency، فوكة',
       navEtudes: 'الدراسة', navTravail: 'العمل في أوروبا', navVoyages: 'الأسفار', navOmra: 'العمرة', navConsult: 'الحجز',
-      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة بفوكة، تيبازة.', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.', credits: 'حقوق الصور',
+      langBtn: 'Français', footTag: 'وكالة أسفار معتمدة. مكتبانا في الجزائر الوسطى وفوكة (تيبازة).', footUniv: 'مجالاتنا', footFollow: 'تابعونا', rights: 'جميع الحقوق محفوظة.', credits: 'حقوق الصور',
       devisFlot: 'عرض سعر مجاني',
       pill: 'رحلات منظمة · تذاكر · تأشيرات',
       h1a: 'سافروا مرتاحين،', h1b: 'ونحن نتكفل بالباقي.',
